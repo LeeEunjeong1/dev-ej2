@@ -12,18 +12,18 @@ tags:
 
 1. values - string.xml - Open editor
 
-![](https://blog.kakaocdn.net/dna/6V5IH/btskEZ7BeQF/AAAAAAAAAAAAAAAAAAAAAJ__8kXxU1v0FLobvifhshvsSX4M2-sWiabyvSt5GfEF/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1790780399&allow_ip=&allow_referer=&signature=%2Fnb8Q7evovZOJTEzXTSuarmi9ZQ%3D)
+![](https://blog.kakaocdn.net/dna/6V5IH/btskEZ7BeQF/AAAAAAAAAAAAAAAAAAAAAJ__8kXxU1v0FLobvifhshvsSX4M2-sWiabyvSt5GfEF/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=CbZZEEsJl86rMo49fgp7qKL00PM%3D)
 
 2. 플러스 버튼을 누르고 -> 추가할 언어 선택
 
-![](https://blog.kakaocdn.net/dna/bVlcU3/btskAYoFYab/AAAAAAAAAAAAAAAAAAAAAFvutaRBpCw2pQZRfmAjHOOJfZzDGQZuvTq66_qFUuX6/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1790780399&allow_ip=&allow_referer=&signature=x6VLKtlebVecuZobhBgcdlu1NbY%3D)
+![](https://blog.kakaocdn.net/dna/bVlcU3/btskAYoFYab/AAAAAAAAAAAAAAAAAAAAAFvutaRBpCw2pQZRfmAjHOOJfZzDGQZuvTq66_qFUuX6/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=n8YMK57xS92LJcmNKTyCJUN%2FfLo%3D)
 
 3. 언어 적용
 
-![](https://blog.kakaocdn.net/dna/P6rkJ/btskCqSfEjw/AAAAAAAAAAAAAAAAAAAAACtWu2uvoN8RSXp8sEpG_5D6R3vyuKLDi_3hw7JLdKKw/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1790780399&allow_ip=&allow_referer=&signature=6lgZJQCt6lytO%2BSZ392E7YoL%2B9s%3D)
+![](https://blog.kakaocdn.net/dna/P6rkJ/btskCqSfEjw/AAAAAAAAAAAAAAAAAAAAACtWu2uvoN8RSXp8sEpG_5D6R3vyuKLDi_3hw7JLdKKw/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=5mo38PJr2JA%2FAXgsi5F3yHqD084%3D)
 
 앱 이름이나, key 같은 언어에 따라 안바뀌는 string 값들은 Untranslatable을 체크해주면 된다.  
   
 +) 여러분은 ChatGPT 쓰세요...
 
-![](https://blog.kakaocdn.net/dna/q6hhQ/btskEUTT6aQ/AAAAAAAAAAAAAAAAAAAAAOSzresne28_zUbG-kO1F4TUzsWrGAdm0-qjkN74wMuc/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1790780399&allow_ip=&allow_referer=&signature=QX6jVJekhWD70V%2Bavvz9YcVGSVo%3D)
+![](https://blog.kakaocdn.net/dna/q6hhQ/btskEUTT6aQ/AAAAAAAAAAAAAAAAAAAAAOSzresne28_zUbG-kO1F4TUzsWrGAdm0-qjkN74wMuc/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=OJd1wzkz%2Fq%2B4Hk785vWE6p9lBso%3D)

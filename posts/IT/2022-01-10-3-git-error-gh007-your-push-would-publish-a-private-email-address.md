@@ -14,6 +14,6 @@ remote: <http://github.com/settings/emails>
 
 해결방법 : git-setting-email 에 들어가서
 
-![](https://blog.kakaocdn.net/dna/cwjZFa/btrp54Sh5WA/AAAAAAAAAAAAAAAAAAAAAICdQlKOQirEnH_I1oU7W87ugG_tBCQX3y6PfVffIDxr/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1790780399&allow_ip=&allow_referer=&signature=fFmlhi3t5JxaAD9wrCyo4feADYk%3D)
+![](https://blog.kakaocdn.net/dna/cwjZFa/btrp54Sh5WA/AAAAAAAAAAAAAAAAAAAAAICdQlKOQirEnH_I1oU7W87ugG_tBCQX3y6PfVffIDxr/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=MzIhuCsXwl5SiaTCp%2BQ9v%2BrQ2Ys%3D)
 
 체크를 풀어준다.

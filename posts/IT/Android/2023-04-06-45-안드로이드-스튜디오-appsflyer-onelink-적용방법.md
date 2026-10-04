@@ -10,7 +10,7 @@ tags:
 
 Appsflyer onelink를 사용하여 구현하였다.
 
-![](https://blog.kakaocdn.net/dna/v0xAt/btr8fZG7FqN/AAAAAAAAAAAAAAAAAAAAAB3Luwy9kwZrPrVI-dpSTEw3ZLC2Z0i9UXmaOYV7xUmd/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1790780399&allow_ip=&allow_referer=&signature=9QvkQInnJ7SyFbOxPJ5EIBpFcr0%3D)
+![](https://blog.kakaocdn.net/dna/v0xAt/btr8fZG7FqN/AAAAAAAAAAAAAAAAAAAAAB3Luwy9kwZrPrVI-dpSTEw3ZLC2Z0i9UXmaOYV7xUmd/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=vZIEhuQjb7zOvKch%2BZfxD%2FZ5kSI%3D)
 
 1. Appsflyer sdk 설치
 
@@ -32,8 +32,8 @@ dependencies {
  tools:node="remove"/>
 ```
 
-![](https://blog.kakaocdn.net/dna/Wc16J/btr8jO5BjOh/AAAAAAAAAAAAAAAAAAAAABy3lZ4N1K1NdwVP2uwcRfGKjp0RQuJfYk-BMsGTcmui/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1790780399&allow_ip=&allow_referer=&signature=Y1yPZwP29%2BIWtuOM0JxxSeiodnc%3D)
-![](https://blog.kakaocdn.net/dna/dcgnOO/btr8hmWzmPS/AAAAAAAAAAAAAAAAAAAAAC7C1RmM0J2bYgRhXqmQlX33XgKK-iMlY_4QYmEp8aI1/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1790780399&allow_ip=&allow_referer=&signature=jzGlWcoQQHHjHUYIeTTZvtpDd6o%3D)
+![](https://blog.kakaocdn.net/dna/Wc16J/btr8jO5BjOh/AAAAAAAAAAAAAAAAAAAAABy3lZ4N1K1NdwVP2uwcRfGKjp0RQuJfYk-BMsGTcmui/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=eEWvVvAjg%2BTtn7HSiUT2hI8iwjk%3D)
+![](https://blog.kakaocdn.net/dna/dcgnOO/btr8hmWzmPS/AAAAAAAAAAAAAAAAAAAAAC7C1RmM0J2bYgRhXqmQlX33XgKK-iMlY_4QYmEp8aI1/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=VlsywDouQaHK9GznCr3OnjkBwqc%3D)
 
 Appsflyer 에서 링크가 생성되면,
 

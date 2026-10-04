@@ -52,7 +52,7 @@ override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
     }
 ```
 
-![](https://blog.kakaocdn.net/dna/bjAJfQ/btrqwuBkWkY/AAAAAAAAAAAAAAAAAAAAADG-94VUOrBV_OkpfTkRwirsCW9TVsijfqhRd2CJjgAN/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1790780399&allow_ip=&allow_referer=&signature=btRKt0NMXwa33uB3%2BTUlj%2FKVKG8%3D)
+![](https://blog.kakaocdn.net/dna/bjAJfQ/btrqwuBkWkY/AAAAAAAAAAAAAAAAAAAAADG-94VUOrBV_OkpfTkRwirsCW9TVsijfqhRd2CJjgAN/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=QxNIKLzZvBP7vcaDmVFtvh7ZVNk%3D)
 
 갑자기 Fragment 생명주기가 왜 나오나 싶겠지만...
 

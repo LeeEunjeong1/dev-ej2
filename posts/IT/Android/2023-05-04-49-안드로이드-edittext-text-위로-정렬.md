@@ -6,8 +6,8 @@ published: "2023-05-04T18:04:31+09:00"
 category: "IT/Android"
 tags:
 ---
-![](https://blog.kakaocdn.net/dna/VEzGN/btsdXcAKXCx/AAAAAAAAAAAAAAAAAAAAAPzdPV3hhzcr9qf5WtNa2CJHiquSFcxU3OJluuyWHPwq/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1790780399&allow_ip=&allow_referer=&signature=vHZNXE7CsJIfmW6wOmkqYX%2BBu50%3D)
-![](https://blog.kakaocdn.net/dna/btEPsF/btsdYOZDbfb/AAAAAAAAAAAAAAAAAAAAAInvtd7K7tdgr-omgzthZpjQlAxzK-sLHNXelOx8g4uT/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1790780399&allow_ip=&allow_referer=&signature=DBrHS2gT5hXYV0Dudw71mizYEjw%3D)
+![](https://blog.kakaocdn.net/dna/VEzGN/btsdXcAKXCx/AAAAAAAAAAAAAAAAAAAAAPzdPV3hhzcr9qf5WtNa2CJHiquSFcxU3OJluuyWHPwq/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=OKqWsQn416MGUATCl5hfhw%2FWXB8%3D)
+![](https://blog.kakaocdn.net/dna/btEPsF/btsdYOZDbfb/AAAAAAAAAAAAAAAAAAAAAInvtd7K7tdgr-omgzthZpjQlAxzK-sLHNXelOx8g4uT/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=98tyM1Wiz6Apxzq99Ye9zuu3CFM%3D)
 
 ```
                <EditText
