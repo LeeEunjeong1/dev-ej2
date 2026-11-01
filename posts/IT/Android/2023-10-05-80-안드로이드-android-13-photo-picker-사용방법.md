@@ -32,7 +32,7 @@ dev-ej2.tistory.com](https://dev-ej2.tistory.com/81)
 
 ### photo picker
 
-![](https://blog.kakaocdn.net/dna/bb5Hcn/btswP1Hw8XX/AAAAAAAAAAAAAAAAAAAAAOH2t_RKjaPr4lgEbzsyhGhRZXxKLxAlncouA_i9xc-K/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=1NTJSoVAnVvz%2BZDwHRFRIcgj67A%3D)
+![](https://blog.kakaocdn.net/dna/bb5Hcn/btswP1Hw8XX/AAAAAAAAAAAAAAAAAAAAAOH2t_RKjaPr4lgEbzsyhGhRZXxKLxAlncouA_i9xc-K/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=7KyiEbpzcIf7R7ISXzuhDad7sAI%3D)
 
 이렇게 ui까지 제공해주는 갤러리내 photo picker이다.
 

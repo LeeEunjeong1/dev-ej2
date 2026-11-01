@@ -96,8 +96,8 @@ uv run artemis ui   # http://localhost:8000
 
 실행이 끝나면 앱에서 찾은 배터리 잔량을 정확히 답해줬고, adb로 확인한 값과도 같았습니다.
 
-![](https://blog.kakaocdn.net/dna/bVdaRa/dJMcahTIBHe/AAAAAAAAAAAAAAAAAAAAAHEHW_Q2VOiB73j2sRXcLZCo6IhWG60bkJi4oBcPiefs/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=qX0BYkOVIiZCfJayX7z00HQIfnI%3D)
-![](https://blog.kakaocdn.net/dna/mIS56/dJMcagtTGYG/AAAAAAAAAAAAAAAAAAAAAKqsaJzc_voMvRg5SylxoDDLW3qnr3Z4lyn2oOPXUvS-/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1793458799&allow_ip=&allow_referer=&signature=HoYlH4mkiooWBaxKE10qcwBtIaM%3D)
+![](https://blog.kakaocdn.net/dna/bVdaRa/dJMcahTIBHe/AAAAAAAAAAAAAAAAAAAAAHEHW_Q2VOiB73j2sRXcLZCo6IhWG60bkJi4oBcPiefs/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Tji7XXsKWSv%2FpgQ%2F%2FJ4tpw5tNjg%3D)
+![](https://blog.kakaocdn.net/dna/mIS56/dJMcagtTGYG/AAAAAAAAAAAAAAAAAAAAAKqsaJzc_voMvRg5SylxoDDLW3qnr3Z4lyn2oOPXUvS-/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=ltXG9XiPlVTel0MLHXJX5s7xMIE%3D)
 
 ## 
 
