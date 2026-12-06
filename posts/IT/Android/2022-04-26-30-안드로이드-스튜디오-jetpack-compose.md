@@ -30,7 +30,7 @@ developer.android.com](https://developer.android.com/jetpack/compose/mental-mode
 
 \*------\*
 
-![](https://blog.kakaocdn.net/dna/dWRCri/btrAK3mHkYk/AAAAAAAAAAAAAAAAAAAAAL8IvE-zFOF6T_NxOczV7eAFWlWkdg0kkyH6UjkRAYz-/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=H3UuVTlUaxfOucbChPsXLvApzx8%3D)
+![](https://blog.kakaocdn.net/dna/dWRCri/btrAK3mHkYk/AAAAAAAAAAAAAAAAAAAAAL8IvE-zFOF6T_NxOczV7eAFWlWkdg0kkyH6UjkRAYz-/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=5S0jAX70BkUnExU3Y84XQ2yAojk%3D)
 
 어머 너무 신기하다!!! 코틀린파일 옆에 디자인창이 바로 뜨다니!! 어머어머!!!
 

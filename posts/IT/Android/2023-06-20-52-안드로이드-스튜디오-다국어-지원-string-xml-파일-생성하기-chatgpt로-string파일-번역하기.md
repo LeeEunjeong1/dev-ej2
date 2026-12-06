@@ -12,18 +12,18 @@ tags:
 
 1. values - string.xml - Open editor
 
-![](https://blog.kakaocdn.net/dna/6V5IH/btskEZ7BeQF/AAAAAAAAAAAAAAAAAAAAAJ__8kXxU1v0FLobvifhshvsSX4M2-sWiabyvSt5GfEF/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=drJaEANlQsl2y5xZiA11PnMXZG4%3D)
+![](https://blog.kakaocdn.net/dna/6V5IH/btskEZ7BeQF/AAAAAAAAAAAAAAAAAAAAAJ__8kXxU1v0FLobvifhshvsSX4M2-sWiabyvSt5GfEF/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=JA2cvffCT0VoXTDfIbdJkgGQBwA%3D)
 
 2. 플러스 버튼을 누르고 -> 추가할 언어 선택
 
-![](https://blog.kakaocdn.net/dna/bVlcU3/btskAYoFYab/AAAAAAAAAAAAAAAAAAAAAFvutaRBpCw2pQZRfmAjHOOJfZzDGQZuvTq66_qFUuX6/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=zvS%2FB1jwPUbYnzgit79cgfwkBXI%3D)
+![](https://blog.kakaocdn.net/dna/bVlcU3/btskAYoFYab/AAAAAAAAAAAAAAAAAAAAAFvutaRBpCw2pQZRfmAjHOOJfZzDGQZuvTq66_qFUuX6/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=6oulFMihPUXoDG84SiXc%2BKZjzNk%3D)
 
 3. 언어 적용
 
-![](https://blog.kakaocdn.net/dna/P6rkJ/btskCqSfEjw/AAAAAAAAAAAAAAAAAAAAACtWu2uvoN8RSXp8sEpG_5D6R3vyuKLDi_3hw7JLdKKw/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=4SSyAxvN94NWMZCErK9IKc7UBI8%3D)
+![](https://blog.kakaocdn.net/dna/P6rkJ/btskCqSfEjw/AAAAAAAAAAAAAAAAAAAAACtWu2uvoN8RSXp8sEpG_5D6R3vyuKLDi_3hw7JLdKKw/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=7WHrM8i%2FHt3FmrqLQIH3Wx0OFZo%3D)
 
 앱 이름이나, key 같은 언어에 따라 안바뀌는 string 값들은 Untranslatable을 체크해주면 된다.  
   
 +) 여러분은 ChatGPT 쓰세요...
 
-![](https://blog.kakaocdn.net/dna/q6hhQ/btskEUTT6aQ/AAAAAAAAAAAAAAAAAAAAAOSzresne28_zUbG-kO1F4TUzsWrGAdm0-qjkN74wMuc/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=tGR0RnoO%2BlCAvDlxYH4VNJgRPZE%3D)
+![](https://blog.kakaocdn.net/dna/q6hhQ/btskEUTT6aQ/AAAAAAAAAAAAAAAAAAAAAOSzresne28_zUbG-kO1F4TUzsWrGAdm0-qjkN74wMuc/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=gGfML8Og1QR24HuFQLRzRilJJqM%3D)

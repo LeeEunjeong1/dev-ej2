@@ -54,7 +54,7 @@ Compose의 선언형 접근 방식에서 위젯은 비교적 스테이트리스(
 
 그런 다음, 컴포저블은 식별 가능한 데이터가 업데이트될 때마다 현재 애플리케이션 상태를 UI로 변환한다.
 
-![](https://blog.kakaocdn.net/dna/buxsUN/btsn0gMma2q/AAAAAAAAAAAAAAAAAAAAAAKPkTIkyuke9exbu3yTOQKGNfVPnpROE3u9b6CpBq9U/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=nCDkeOm4rinbi%2F252wErxBFScM0%3D)
+![](https://blog.kakaocdn.net/dna/buxsUN/btsn0gMma2q/AAAAAAAAAAAAAAAAAAAAAAKPkTIkyuke9exbu3yTOQKGNfVPnpROE3u9b6CpBq9U/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=ywvswnqLT%2B48tecxRndqBan0TFc%3D)
 
 앱 로직은 최상위의 구성 가능한 함수에 데이터를 제공한다.
 
@@ -68,7 +68,7 @@ Compose의 선언형 접근 방식에서 위젯은 비교적 스테이트리스(
 
 이렇게 하면 UI 요소가 다시 그려진다. 이 프로세스를 재구성이라고 한다.
 
-![](https://blog.kakaocdn.net/dna/ryAPa/btsnZg0t3jb/AAAAAAAAAAAAAAAAAAAAAFWNPDAsDdS7GgmPet2yyERuSMhSmyxCTGxCgN7X-hiZ/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=DWsVJPHJNeC4yWZY722MDsLTh08%3D)
+![](https://blog.kakaocdn.net/dna/ryAPa/btsnZg0t3jb/AAAAAAAAAAAAAAAAAAAAAFWNPDAsDdS7GgmPet2yyERuSMhSmyxCTGxCgN7X-hiZ/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=MC7gRuqkomtWRz%2Fffmu1J45HCaw%3D)
 
 사용자가 UI 요소와 상호작용하며 이에 따라 이벤트가 트리거된다.
 

@@ -6,7 +6,7 @@ published: "2023-08-01T13:57:00+09:00"
 category: "IT"
 tags:
 ---
-![](https://blog.kakaocdn.net/dna/ucaBS/btsppIuX87K/AAAAAAAAAAAAAAAAAAAAABABLUMMfex-bV3OCibjQyGM1rX7yQrzcDQfARZxm7v-/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=sH0WW5zg4Ab2lgyk2QvRC7wpWp8%3D)
+![](https://blog.kakaocdn.net/dna/ucaBS/btsppIuX87K/AAAAAAAAAAAAAAAAAAAAABABLUMMfex-bV3OCibjQyGM1rX7yQrzcDQfARZxm7v-/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=RJFXGLlh3VBCuukOAG5GJoQKjGw%3D)
 
 ​
 
@@ -16,7 +16,7 @@ tags:
 
 ​
 
-![](https://blog.kakaocdn.net/dna/vYdtp/btspFj1LZlJ/AAAAAAAAAAAAAAAAAAAAAH65-x1HR4L5QBWbKIviTFFa_NkLV0e7u0jf-vhUqu6e/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Lt3vjlgMTWk5fGrWX8ehDngW1jE%3D)
+![](https://blog.kakaocdn.net/dna/vYdtp/btspFj1LZlJ/AAAAAAAAAAAAAAAAAAAAAH65-x1HR4L5QBWbKIviTFFa_NkLV0e7u0jf-vhUqu6e/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=X3Z374DnxdwEhoeGXMgo%2Bx6iD44%3D)
 
 ​
 
@@ -26,7 +26,7 @@ tags:
 
 ​
 
-![](https://blog.kakaocdn.net/dna/lkntm/btspsUWdo4G/AAAAAAAAAAAAAAAAAAAAAFHw6ttYWLRZ65-5Ui6XFgclqP9HAJ-Synp5ewcnnDCk/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=CGrbkY%2F5X0m8qGepifH8nKchmD8%3D)![](https://blog.kakaocdn.net/dna/bsBYZG/btspmMdzdR8/AAAAAAAAAAAAAAAAAAAAADQEYCHHWVDipT3unPR42p_RDfZ1S_h2iw8Dtq4pG71i/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=3DeE58MslH9487QeAWc%2B0MI3wgY%3D)
+![](https://blog.kakaocdn.net/dna/lkntm/btspsUWdo4G/AAAAAAAAAAAAAAAAAAAAAFHw6ttYWLRZ65-5Ui6XFgclqP9HAJ-Synp5ewcnnDCk/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=QZaCcNI%2BpqoT4tdN1b9UlG45ss0%3D)![](https://blog.kakaocdn.net/dna/bsBYZG/btspmMdzdR8/AAAAAAAAAAAAAAAAAAAAADQEYCHHWVDipT3unPR42p_RDfZ1S_h2iw8Dtq4pG71i/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=bQxxN4kD5p5Bz0r6BraPWcWBmuA%3D)
 
 이벤트부스에서 손가락펀치, 다트 등등을 할 수가 있었다.
 
@@ -38,7 +38,7 @@ tags:
 
 ​
 
-![](https://blog.kakaocdn.net/dna/k5KTV/btspMjmsAVd/AAAAAAAAAAAAAAAAAAAAAGfTMUuKEMV7D8pVWbMLR06-a810e5PYMdc7tiyLv_fK/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=DnZkxnBFubbDBCulAfYfQTqj2ZE%3D)![](https://blog.kakaocdn.net/dna/c7P2TH/btspMKxtQsB/AAAAAAAAAAAAAAAAAAAAAL1TCuX4_aEEvkP1dut2Nqh30xQrwq5-vr5qVOQShhCN/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=67vuGUNa%2BSMVNID4EVFoZn8NAB4%3D)
+![](https://blog.kakaocdn.net/dna/k5KTV/btspMjmsAVd/AAAAAAAAAAAAAAAAAAAAAGfTMUuKEMV7D8pVWbMLR06-a810e5PYMdc7tiyLv_fK/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=pLlOfafo4kAwr%2B0pgkI018%2Fw9Lc%3D)![](https://blog.kakaocdn.net/dna/c7P2TH/btspMKxtQsB/AAAAAAAAAAAAAAAAAAAAAL1TCuX4_aEEvkP1dut2Nqh30xQrwq5-vr5qVOQShhCN/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=SRhbiQUbrUw9Xnn99eXpS1G9CG0%3D)
 
 데브오션에서 헤엄도 쳐보고ㅋㅋㅋㅋㅋ
 
@@ -46,7 +46,7 @@ tags:
 
 ​
 
-![](https://blog.kakaocdn.net/dna/lTKI8/btspH1zEtAu/AAAAAAAAAAAAAAAAAAAAAO3MUjBebtBwPM3DAvlI-yUT_lPTl0Ag-PG5JSUYS0IV/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=RqKRwkWJCspHuCIVToy%2FGUxfCL8%3D)
+![](https://blog.kakaocdn.net/dna/lTKI8/btspH1zEtAu/AAAAAAAAAAAAAAAAAAAAAO3MUjBebtBwPM3DAvlI-yUT_lPTl0Ag-PG5JSUYS0IV/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=k0hN%2Fw4qPT1mu0r1K6NQW0bIkPo%3D)
 
 ​
 
@@ -54,7 +54,7 @@ tags:
 
 ​
 
-![](https://blog.kakaocdn.net/dna/cqnKqG/btspCmqXO8i/AAAAAAAAAAAAAAAAAAAAAIX9jA073XlP9ZbbzINKlB692hUnSjJsxGceCEjp25Hl/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=bCPqtPoqJIxjnHqtFQnQQHyz64o%3D)
+![](https://blog.kakaocdn.net/dna/cqnKqG/btspCmqXO8i/AAAAAAAAAAAAAAAAAAAAAIX9jA073XlP9ZbbzINKlB692hUnSjJsxGceCEjp25Hl/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=xTrC3C1sl7u1CIoUpVyD%2BbGbG%2B0%3D)
 
 ​
 
@@ -64,7 +64,7 @@ tags:
 
 ​
 
-![](https://blog.kakaocdn.net/dna/btnXXY/btspFMvZAaD/AAAAAAAAAAAAAAAAAAAAAOt86ByBJRJo17cJRh712khulLRSSimfkrS51dDjGpUM/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=2bJSLHWYxXCteQg9K86qvrHi9HY%3D)
+![](https://blog.kakaocdn.net/dna/btnXXY/btspFMvZAaD/AAAAAAAAAAAAAAAAAAAAAOt86ByBJRJo17cJRh712khulLRSSimfkrS51dDjGpUM/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=tEALZxe3h9Lb%2F0DKz2eNj0UnkGQ%3D)
 
 ​
 
@@ -72,7 +72,7 @@ pluu님의 안드로이드스튜디오 툴 소개!
 
 요번에 Giraffe로 업데이트를 해서 은근 흥미로운 주제였다.
 
-![](https://blog.kakaocdn.net/dna/rfHxt/btspUnI1za9/AAAAAAAAAAAAAAAAAAAAAOVZbSWQOgF4ifuaz21x4C5137hxhCFFLDRkgKiIPj_I/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=vEB6hxHeGYLAcjntP7BSshHWcT8%3D)
+![](https://blog.kakaocdn.net/dna/rfHxt/btspUnI1za9/AAAAAAAAAAAAAAAAAAAAAOVZbSWQOgF4ifuaz21x4C5137hxhCFFLDRkgKiIPj_I/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=JTSD2Ig8OQrnMG%2BXOgcSY%2BZERl8%3D)
 
 ​
 
@@ -92,7 +92,7 @@ pluu님의 안드로이드스튜디오 툴 소개!
 
 나도 기록을 습관화 하는 개발자가 되어야겠다는 작은 결심을 하였다.
 
-![](https://blog.kakaocdn.net/dna/efmgzm/btspnjCbPDz/AAAAAAAAAAAAAAAAAAAAAJoApJ2lnVCR7Pwg1P50k9sZwlu79sUGu3fYd4naY4NK/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=X9zMHGrgImTFhhwopFPu32n%2BD20%3D)![](https://blog.kakaocdn.net/dna/r7F7h/btspsE6MMOl/AAAAAAAAAAAAAAAAAAAAAIJEznaupU4Aw8eDgImUK5yBIWqJR-Ug8NNCK1jQ5CQk/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=D%2BJ6UqRaPDYE727RWxMR0b8YFFA%3D)
+![](https://blog.kakaocdn.net/dna/efmgzm/btspnjCbPDz/AAAAAAAAAAAAAAAAAAAAAJoApJ2lnVCR7Pwg1P50k9sZwlu79sUGu3fYd4naY4NK/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=GdJb4J6KYMIbqotQL%2BPPRqvsI2Y%3D)![](https://blog.kakaocdn.net/dna/r7F7h/btspsE6MMOl/AAAAAAAAAAAAAAAAAAAAAIJEznaupU4Aw8eDgImUK5yBIWqJR-Ug8NNCK1jQ5CQk/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=3DB4CW2d0lCBziYAjlJGw4pKKkk%3D)
 
 ​
 
@@ -106,4 +106,4 @@ pluu님의 안드로이드스튜디오 툴 소개!
 
 ​
 
-![](https://blog.kakaocdn.net/dna/VobiQ/btspokU6dTK/AAAAAAAAAAAAAAAAAAAAAOTFNn1u6Od6SmptnjVjLkU9ZQfTA75AnadFS_0gbJV_/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=m35DAGd%2FTV56gdDmD0YcPJapuek%3D)
+![](https://blog.kakaocdn.net/dna/VobiQ/btspokU6dTK/AAAAAAAAAAAAAAAAAAAAAOTFNn1u6Od6SmptnjVjLkU9ZQfTA75AnadFS_0gbJV_/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=rtobNyoQHJqAy0J%2BwHRIxODts8I%3D)

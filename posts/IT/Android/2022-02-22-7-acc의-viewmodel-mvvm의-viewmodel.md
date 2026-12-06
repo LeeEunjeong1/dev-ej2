@@ -6,7 +6,7 @@ published: "2022-02-22T16:01:09+09:00"
 category: "IT/Android"
 tags:
 ---
-![](https://blog.kakaocdn.net/dna/c7QNnt/btrtXxQvGB3/AAAAAAAAAAAAAAAAAAAAALgnSDonEBjM0VGVTBDfq25cic2QXLpWnt0VjI2fwMIh/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=MTUIrpSM84ykpDPZrHEQxiCiRnk%3D)
+![](https://blog.kakaocdn.net/dna/c7QNnt/btrtXxQvGB3/AAAAAAAAAAAAAAAAAAAAALgnSDonEBjM0VGVTBDfq25cic2QXLpWnt0VjI2fwMIh/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=w9Z2lYoihNEajKC9H3vEAdR%2FpxQ%3D)
 
 지금까지... MVVM패턴으로 잘 개발하고 있다고 생각을 했는데, 다시보니 그냥 ACC의 ViewMdoel로 개발을 하다가 MVVM패턴처럼 보인 것 같다.
 

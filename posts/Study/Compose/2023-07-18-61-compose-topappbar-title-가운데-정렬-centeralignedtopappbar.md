@@ -22,7 +22,7 @@ fun CenterAlignedTopAppBar(
 ): Unit
 ```
 
-![](https://blog.kakaocdn.net/dna/cFsrHu/btsnZBDh33G/AAAAAAAAAAAAAAAAAAAAAH1vGTCH4MLAe67AzA5xrxGFZLLnoT579ufSpQsb1TSu/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=ngbdtAyIw3WLG8w2lKQqFQqcxLk%3D)
+![](https://blog.kakaocdn.net/dna/cFsrHu/btsnZBDh33G/AAAAAAAAAAAAAAAAAAAAAH1vGTCH4MLAe67AzA5xrxGFZLLnoT579ufSpQsb1TSu/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=Fd%2B6a28yJjTS1w95xVgPyx6%2B8vg%3D)
 
 <https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary>
 

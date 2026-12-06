@@ -20,17 +20,17 @@ www.jetbrains.com](https://www.jetbrains.com/idea/download/?section=mac)
 
 위 링크에 들어가서, 자신의 운영체제에 맞게 다운받아주면 된다.
 
-![](https://blog.kakaocdn.net/dna/RSs0z/btsofsGxwqN/AAAAAAAAAAAAAAAAAAAAAO2dqO9HOkTFSM8S2cB5k087Cm7s81tNQgfWzYrfrkE1/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=ZUk%2Fk3dqVZyvVwKSUMbk4jtmYqE%3D)
+![](https://blog.kakaocdn.net/dna/RSs0z/btsofsGxwqN/AAAAAAAAAAAAAAAAAAAAAO2dqO9HOkTFSM8S2cB5k087Cm7s81tNQgfWzYrfrkE1/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=lwju8hgJk0xngUJMkAKiEy%2FPrms%3D)
 
 코틀린을 공부하기에는 커뮤니티버전도 충분하여 컴퓨니티 에디션을 다운받아주었다.
 
 ## Kotlin Project 생성
 
-![](https://blog.kakaocdn.net/dna/nkuO6/btsoiZbLIkf/AAAAAAAAAAAAAAAAAAAAABuU6qgbivI-zV9GIy3yHTdjUx01zXazVVpu4PMy3E3d/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=KqZZq6HDRx7l69I9Up1wNRb9AS0%3D)
+![](https://blog.kakaocdn.net/dna/nkuO6/btsoiZbLIkf/AAAAAAAAAAAAAAAAAAAAABuU6qgbivI-zV9GIy3yHTdjUx01zXazVVpu4PMy3E3d/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=DTx%2Fz4x9PsX5J4B8inzKzVA96vE%3D)
 
 Name을 정하고, Language는 Kotlin으로 해주고 Create를 해주면 된다.
 
-![](https://blog.kakaocdn.net/dna/qy0Yx/btsofoxe30l/AAAAAAAAAAAAAAAAAAAAAJ2wHOG_XLpDb6eP4YX6B14fzdnv9S7mELPH7ZmzhPt1/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=rH3UC5Cw3wFa8JJ7cOv6yKc9DNU%3D)
+![](https://blog.kakaocdn.net/dna/qy0Yx/btsofoxe30l/AAAAAAAAAAAAAAAAAAAAAJ2wHOG_XLpDb6eP4YX6B14fzdnv9S7mELPH7ZmzhPt1/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=wGtAHv1obs2TRFfmSt9623K0M6M%3D)
 
 똬라란 프로젝트가 만들어졌다.
 
@@ -40,11 +40,11 @@ Main.kt 파일은 자동으로 생겼다. 위에 Run 버튼을 누르면 print�
 
 ++) 추가로 쓰고있는 IntelliJ 플러그인 추천
 
-![](https://blog.kakaocdn.net/dna/dn9jgT/btsoeJa0Czp/AAAAAAAAAAAAAAAAAAAAAJmBlfC-i9RayrUUZ7v3deV4iwsVXMXBM-5jpXRdQ0QQ/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=kw%2BwryXz1hU0pkemayU8kOn0yyM%3D)
+![](https://blog.kakaocdn.net/dna/dn9jgT/btsoeJa0Czp/AAAAAAAAAAAAAAAAAAAAAJmBlfC-i9RayrUUZ7v3deV4iwsVXMXBM-5jpXRdQ0QQ/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=Fq7VUzmg7RcR%2Fm2b%2FGf08dr9TVU%3D)
 
 플러그인을 설치하고 싶으면, 맥북 기준 Preferences > Plugins 에 가서 원하는 것을 설치할 수 있다.
 
-![](https://blog.kakaocdn.net/dna/djLocm/btsoftk8BLA/AAAAAAAAAAAAAAAAAAAAAMxImjnJN_dbEw_rYmrmYViNQQnEgBpVh50HZJDTiYVm/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=byiQLX6KKVLB0w5Ygmox5rHPuRU%3D)![](https://blog.kakaocdn.net/dna/46ZvG/btsoa911Vgs/AAAAAAAAAAAAAAAAAAAAAB6pKGg4wSPwiiXEadcJbxe5v8QZXUGKNRQp2vsMI54a/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=sxj8MS0I4jyN7XudtUOLDjBBr5U%3D)
+![](https://blog.kakaocdn.net/dna/djLocm/btsoftk8BLA/AAAAAAAAAAAAAAAAAAAAAMxImjnJN_dbEw_rYmrmYViNQQnEgBpVh50HZJDTiYVm/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=B%2Bx61HGeLa%2BS4%2ByYoLXUeyFtimw%3D)![](https://blog.kakaocdn.net/dna/46ZvG/btsoa911Vgs/AAAAAAAAAAAAAAAAAAAAAB6pKGg4wSPwiiXEadcJbxe5v8QZXUGKNRQp2vsMI54a/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=aSDTzWcgcAODIu06GxerOW3L2iw%3D)
 
 Rainbow Brackets - 괄호가 많아질때 괄호 구분에 용이하다
 
